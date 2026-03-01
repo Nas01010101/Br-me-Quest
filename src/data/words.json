@@ -1,0 +1,76 @@
+{
+  "words": [
+    {
+      "id": "heureux",
+      "text": "heureux",
+      "aura": "#FFD54A",
+      "emoji": "😊"
+    },
+    {
+      "id": "triste",
+      "text": "triste",
+      "aura": "#5B9BD5",
+      "emoji": "😢"
+    },
+    {
+      "id": "fache",
+      "text": "fâché",
+      "aura": "#E74C3C",
+      "emoji": "😠"
+    },
+    {
+      "id": "fier",
+      "text": "fier",
+      "aura": "#2ECC71",
+      "emoji": "😄"
+    },
+    {
+      "id": "surpris",
+      "text": "surpris",
+      "aura": "#F39C12",
+      "emoji": "😲"
+    },
+    {
+      "id": "effraye",
+      "text": "effrayé",
+      "aura": "#34495E",
+      "emoji": "😨"
+    },
+    {
+      "id": "degoute",
+      "text": "dégoûté",
+      "aura": "#27AE60",
+      "emoji": "🤢"
+    },
+    {
+      "id": "gene",
+      "text": "gêné",
+      "aura": "#E67E22",
+      "emoji": "😳"
+    },
+    {
+      "id": "reconnaissant",
+      "text": "reconnaissant",
+      "aura": "#F1C40F",
+      "emoji": "🙏"
+    },
+    {
+      "id": "accable",
+      "text": "accablé",
+      "aura": "#8E44AD",
+      "emoji": "😫"
+    },
+    {
+      "id": "frustre",
+      "text": "frustré",
+      "aura": "#C0392B",
+      "emoji": "😤"
+    },
+    {
+      "id": "emerveille",
+      "text": "émerveillé",
+      "aura": "#9B59B6",
+      "emoji": "🤩"
+    }
+  ]
+}

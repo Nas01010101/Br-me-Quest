@@ -1,0 +1,157 @@
+{
+    "levels": [
+        {
+            "id": 1,
+            "title": "La Forêt Enchantée",
+            "background": "bg_forest",
+            "npc_sprite": "spirit",
+            "fog_color": "0xffffff",
+            "fog_alpha": 0.65,
+            "door_color": "0x6a3ec4",
+            "challenges": [
+                {
+                    "id": "c1_heureux",
+                    "wordId": "heureux",
+                    "choices": [
+                        "heureux",
+                        "triste",
+                        "fâché"
+                    ]
+                },
+                {
+                    "id": "c1_triste",
+                    "wordId": "triste",
+                    "choices": [
+                        "triste",
+                        "fier",
+                        "surpris"
+                    ]
+                },
+                {
+                    "id": "c1_fache",
+                    "wordId": "fache",
+                    "choices": [
+                        "fâché",
+                        "effrayé",
+                        "heureux"
+                    ]
+                },
+                {
+                    "id": "c1_fier",
+                    "wordId": "fier",
+                    "choices": [
+                        "fier",
+                        "triste",
+                        "gêné"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Le Château Médiéval",
+            "background": "bg_castle",
+            "npc_sprite": "spirit",
+            "fog_color": "0xffffee",
+            "fog_alpha": 0.5,
+            "door_color": "0x3b82f6",
+            "challenges": [
+                {
+                    "id": "c2_surpris",
+                    "wordId": "surpris",
+                    "type": "FILL_IN",
+                    "sentence": "Quand j'ai vu le dragon géant, j'étais très _____ !",
+                    "choices": [
+                        "surpris",
+                        "effrayé",
+                        "dégoûté"
+                    ]
+                },
+                {
+                    "id": "c2_effraye",
+                    "wordId": "effraye",
+                    "type": "FILL_IN",
+                    "sentence": "Il fait si sombre dans ce château, je suis _____.",
+                    "choices": [
+                        "effrayé",
+                        "fier",
+                        "accablé"
+                    ]
+                },
+                {
+                    "id": "c2_degoute",
+                    "wordId": "degoute",
+                    "type": "FILL_IN",
+                    "sentence": "Il y a des toiles d'araignées partout, je suis _____.",
+                    "choices": [
+                        "dégoûté",
+                        "gêné",
+                        "heureux"
+                    ]
+                },
+                {
+                    "id": "c2_gene",
+                    "wordId": "gene",
+                    "type": "FILL_IN",
+                    "sentence": "J'ai oublié le nom de la princesse, je me sens _____.",
+                    "choices": [
+                        "gêné",
+                        "surpris",
+                        "frustré"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "Le Royaume Céleste",
+            "background": "bg_clouds",
+            "npc_sprite": "spirit",
+            "fog_color": "0xffddaa",
+            "fog_alpha": 0.5,
+            "door_color": "0xffaa00",
+            "challenges": [
+                {
+                    "id": "c3_reconnaissant",
+                    "wordId": "reconnaissant",
+                    "type": "SENTENCE",
+                    "choices": [
+                        "Merci pour ton aide, je suis reconnaissant.",
+                        "Je suis accablé par le travail.",
+                        "Je suis frustré de ne pas comprendre."
+                    ]
+                },
+                {
+                    "id": "c3_accable",
+                    "wordId": "accable",
+                    "type": "SENTENCE",
+                    "choices": [
+                        "Beaucoup d'ennemis, je suis accablé.",
+                        "Le ciel est beau, je suis émerveillé.",
+                        "Le dragon me fait peur, je suis effrayé."
+                    ]
+                },
+                {
+                    "id": "c3_frustre",
+                    "wordId": "frustre",
+                    "type": "SENTENCE",
+                    "choices": [
+                        "Je n'arrive pas à voler, je suis frustré.",
+                        "J'ai reçu un cadeau, je suis reconnaissant.",
+                        "Une grande surprise, je suis surpris."
+                    ]
+                },
+                {
+                    "id": "c3_emerveille",
+                    "wordId": "emerveille",
+                    "type": "SENTENCE",
+                    "choices": [
+                        "Ces étoiles filantes, je suis émerveillé !",
+                        "Manger des insectes, je suis dégoûté.",
+                        "Une montagne de travail, je suis accablé."
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "challenges": [
+        {
+            "id": "spirit_heureux",
+            "type": "IDENTIFY",
+            "phase": 1,
+            "wordId": "heureux",
+            "choices": [
+                "heureux",
+                "triste",
+                "fâché"
+            ]
+        },
+        {
+            "id": "spirit_triste",
+            "type": "IDENTIFY",
+            "phase": 1,
+            "wordId": "triste",
+            "choices": [
+                "triste",
+                "fier",
+                "nerveux"
+            ]
+        },
+        {
+            "id": "spirit_fache",
+            "type": "IDENTIFY",
+            "phase": 1,
+            "wordId": "fache",
+            "choices": [
+                "fâché",
+                "confus",
+                "heureux"
+            ]
+        },
+        {
+            "id": "spirit_fier",
+            "type": "IDENTIFY",
+            "phase": 1,
+            "wordId": "fier",
+            "choices": [
+                "fier",
+                "triste",
+                "nerveux"
+            ]
+        }
+    ]
+}
